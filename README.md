@@ -19,7 +19,13 @@ Construindo coisas, conectando sistemas e às vezes quebrando produção. ☕
 </td>
 <td width="38%" align="center">
 
-<img src="./assets/avatar.png" width="240" alt="Bonequinho do Gabriel com gorro de Natal e MacBook"/>
+<div align="center">
+  <img
+    src="https://raw.githubusercontent.com/gabszv/gabszv/main/assets/avatar.png"
+    width="240"
+    alt="Bonequinho do Gabriel"
+  />
+</div>
 
 </td>
 </tr>
