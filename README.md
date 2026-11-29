@@ -90,15 +90,23 @@ Trabalho com JavaScript, Python, SQL, Node.js, n8n e Bitrix24. Gosto de transfor
 
 ---
 
-## 🐍 A cobra do 67
+## 🐍 Minhas contribuições
 
 <div align="center">
 
-<img src="./assets/snake-67.svg" width="100%" alt="Cobrinha vermelha percorrendo o formato 67"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gabszv/gabszv/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gabszv/gabszv/output/github-contribution-grid-snake.svg">
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/gabszv/gabszv/output/github-contribution-grid-snake.svg" width="100%">
+</picture>
 
-<sub>Não é uma cobrinha qualquer. É uma cobrinha com visão de futuro. 67 🐍</sub>
+<br/>
+
+<sub>Comendo contribuições e acumulando commits. 🐍</sub>
 
 </div>
+
+---
 
 <div align="center">
 
