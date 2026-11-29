@@ -1,86 +1,79 @@
- <div align="center">
+<div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1200&color=8B5CF6&center=true&vCenter=true&width=650&lines=Ol%C3%A1%2C+eu+sou+Gabriel+Vidal+%F0%9F%91%8B;Backend+%7C+APIs+%7C+Automa%C3%A7%C3%B5es;Transformando+ideias+em+c%C3%B3digo...;E+bugs+em+novas+funcionalidades+%F0%9F%98%85" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1100&color=FF253A&center=true&vCenter=true&width=720&lines=Ol%C3%A1%2C+eu+sou+Gabriel+Vidal+%F0%9F%91%8B;Backend+%7C+APIs+%7C+Automa%C3%A7%C3%B5es;Construindo+coisas+e+conectando+sistemas;Um+dia+um+projeto+vai+me+deixar+milion%C3%A1rio" alt="Typing SVG" />
 
-<p>
-  <b>Desenvolvedor de Software</b><br/>
-  Backend • APIs • Automações • Integrações
-</p>
+<br/>
 
-<a href="https://www.linkedin.com/in/gabriel-vidal-oliveira/">
-  <img src="https://img.shields.io/badge/LinkedIn-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:dev.gabrielvidal@gmail.com">
-  <img src="https://img.shields.io/badge/Email-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://www.instagram.com/gabsz.v/">
-  <img src="https://img.shields.io/badge/Instagram-8B5CF6?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
+<!-- OPCIONAL: coloque seu bonequinho em assets/avatar.png e descomente a linha abaixo -->
+<!-- <img src="./assets/avatar.png" width="190" alt="Bonequinho do Gabriel" /> -->
+
+### Desenvolvedor de Software · Backend Developer · Automation Engineer
+
+[![Email](https://img.shields.io/badge/Email-FF253A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dev.gabrielvidal@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-FF253A?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-vidal-oliveira/)
+[![Instagram](https://img.shields.io/badge/Instagram-FF253A?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/gabsz.v/)
+[![GitHub](https://img.shields.io/badge/GitHub-FF253A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gabszv)
 
 </div>
 
 ---
 
-## 👨‍💻 Sobre mim
+## `> Sobre mim`
 
-Sou desenvolvedor de software, apaixonado por tecnologia e por descobrir novas maneiras de resolver problemas.
+Desenvolvedor de software com foco em **backend, APIs, automações e integrações**.
 
-Atuo principalmente com backend, APIs, automações e integração entre sistemas.
+Trabalho com JavaScript, Python, SQL, Node.js, n8n e Bitrix24. Gosto de transformar processos complicados em soluções simples, conectar sistemas e automatizar o que não deveria precisar ser feito manualmente.
 
-Gosto de transformar processos complicados em soluções simples, fazer sistemas conversarem entre si e automatizar tudo que puder ser automatizado.
-
-- 🔧 Trabalhando com desenvolvimento e integrações.
-- 🧠 Estudando Node.js, TypeScript, Python e arquitetura backend.
-- ⚙️ Criando automações com n8n e Bitrix24.
+- 🔧 Desenvolvimento de APIs e integrações.
+- ⚙️ Automações e fluxos com n8n e Bitrix24.
+- 🧠 Estudando Node.js, TypeScript e arquitetura backend.
 - 🚀 Sempre inventando algum projeto novo.
 
-Ah, e claro: um dia ainda vou vender um projeto daqui por milhões. Tmj!
+> Ah, e claro: um dia ainda vou vender um projeto daqui por milhões. Tmj! 🚀
 
 ---
 
-## 🛠️ Tecnologias
+## `> Tech stack`
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=javascript,typescript,nodejs,python,java,mysql,postgres,docker,git,github&theme=dark" />
+[![My Skills](https://skillicons.dev/icons?i=javascript,typescript,nodejs,python,java,mysql,postgres,docker,git,github&theme=dark)](https://skillicons.dev)
 
-</div>
+<br/>
 
-### Também trabalho com
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
-<img src="https://img.shields.io/badge/Bitrix24-2FC6F6?style=for-the-badge&logo=bitrix24&logoColor=white"/>
-<img src="https://img.shields.io/badge/REST_APIs-8B5CF6?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+![n8n](https://img.shields.io/badge/n8n-FF253A?style=for-the-badge&logo=n8n&logoColor=white)
+![Bitrix24](https://img.shields.io/badge/Bitrix24-FF253A?style=for-the-badge&logo=bitrix24&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-FF253A?style=for-the-badge&logo= fastapi&logoColor=white)
 
 </div>
 
 ---
 
-## 📊 GitHub Analytics
+## `> GitHub analytics`
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=gabszv&show_icons=true&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=8B5CF6&text_color=FFFFFF&rank_icon=github"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabszv&layout=compact&hide_border=true&bg_color=0D1117&title_color=8B5CF6&text_color=FFFFFF&langs_count=6"/>
+<a href="https://github.com/gabszv">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=gabszv&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF253A&icon_color=FF253A&text_color=FFFFFF&rank_icon=github" alt="Estatísticas do GitHub" />
+</a>
+<a href="https://github.com/gabszv">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabszv&layout=compact&hide_border=true&bg_color=0D1117&title_color=FF253A&text_color=FFFFFF&langs_count=6" alt="Linguagens mais usadas" />
+</a>
 
 </div>
 
 ---
 
-## 🐍 Minhas contribuições
+## `> Contributions`
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/gabszv/gabszv/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake"/>
+<img src="https://raw.githubusercontent.com/gabszv/gabszv/output/github-contribution-grid-snake-dark.svg" alt="Animação da cobrinha nas contribuições" />
 
 </div>
 
 <div align="center">
 
-<sub>Feito com café, código e uma quantidade questionável de ideias.</sub>
+**Construindo, aprendendo e tentando não colocar `console.log()` em produção.**
 
 </div>
