@@ -71,6 +71,6 @@ Trabalho com JavaScript, Python, SQL, Node.js, n8n e Bitrix24. Gosto de transfor
 
 <div align="center">
 
-**Construindo, aprendendo e tentando não colocar `console.log()` em produção.**
+**Construindo, aprendendo e farmando.**
 
 </div>
