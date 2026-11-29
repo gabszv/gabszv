@@ -4,8 +4,7 @@
 
 <br/>
 
-<!-- OPCIONAL: coloque seu bonequinho em assets/avatar.png e descomente a linha abaixo -->
-<!-- <img src="./assets/avatar.png" width="190" alt="Bonequinho do Gabriel" /> -->
+
 
 ### Desenvolvedor de Software · Backend Developer · Automation Engineer
 
@@ -41,9 +40,7 @@ Trabalho com JavaScript, Python, SQL, Node.js, n8n e Bitrix24. Gosto de transfor
 
 <br/>
 
-![n8n](https://img.shields.io/badge/n8n-FF253A?style=for-the-badge&logo=n8n&logoColor=white)
-![Bitrix24](https://img.shields.io/badge/Bitrix24-FF253A?style=for-the-badge&logo=bitrix24&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-FF253A?style=for-the-badge&logo= fastapi&logoColor=white)
+
 
 </div>
 
