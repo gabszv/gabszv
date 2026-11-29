@@ -20,9 +20,8 @@ Construindo coisas, conectando sistemas e às vezes quebrando produção. ☕
 <td width="38%" align="center">
 
 <div align="center">
-  <img src="./assets/avatar.png" width="240" alt="Bonequinho do Gabriel"/>
+  <img src="./avatar.png" width="240" alt="Bonequinho do Gabriel"/>
 </div>
-
 </td>
 </tr>
 </table>
