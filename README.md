@@ -57,18 +57,49 @@ Trabalho com JavaScript, Python, SQL, Node.js, n8n e Bitrix24. Gosto de transfor
 
 ---
 
-## 🔴 My Stack ~
+## 🔴🔴 My Stack ~
 
 <div align="center">
 
-[![Skills](https://skillicons.dev/icons?i=javascript,typescript,nodejs,python,java,mysql,postgres,docker,git,github&theme=dark)](https://skillicons.dev)
+💻 Languages & Development
+
+<img src="https://skillicons.dev/icons?i=javascript,typescript,java,python,html,css,nodejs&theme=dark" />
+
+<br/><br/>
+
+🛠️ Tools & Environment
+
+<img src="https://skillicons.dev/icons?i=vscode,git,github,linux,docker,mysql,postgres&theme=dark" />
+
+<br/><br/>
+
+🤖 AI & Machine Learning
+
+<img src="https://skillicons.dev/icons?i=tensorflow&theme=dark" />
 
 <br/>
 
-<!-- BOTÕES DE FERRAMENTAS E TECNOLOGIAS: ESCREVA AQUI -->
+
+
+
+<br/><br/>
+
+⚙️ Automation & Integrations
+
+
+
+
+
+
+<br/><br/>
+
+🧪 Testing & Data
+
+
+
+
 
 </div>
-
 ---
 
 ## 📊 GitHub Stats
