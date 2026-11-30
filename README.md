@@ -6,13 +6,11 @@
 <tr>
 <td width="62%" valign="middle">
 
-# Gabriel <span style="color:#ff253a">Vidal</span>
+# <span style="color:#ff253a">Gabriel</span> <span style="color:#2ea043">Vidal</span>
 
 ### Backend Developer · Automation Engineer
 
-Construindo coisas, conectando sistemas e às vezes quebrando produção. ☕
-
-<!-- BOTÕES PRINCIPAIS: ESCREVA AQUI OS BOTÕES QUE DESEJA ADICIONAR -->
+Interested in backend development, CRM systems, automation and building useful software solutions.
 
 </td>
 <td width="38%" align="center">
@@ -32,20 +30,14 @@ Construindo coisas, conectando sistemas e às vezes quebrando produção. ☕
 <tr>
 <td width="68%" valign="top">
 
-## 🔴 Sobre mim
+## 🔴 About Me
 
 Backend Development · CRM Development · Process Automation · Workflow Automation · API Integration · System Integration · Database Management · Artificial Intelligence · Machine Learning · Software Testing · Web Development · Business Process Optimization
 
 </td>
 <td width="32%" valign="top">
 
-## 📡 Conecte-se
-
-<!-- BOTÃO DE EMAIL: ESCREVA AQUI -->
-
-<!-- BOTÃO DO LINKEDIN: ESCREVA AQUI -->
-
-<!-- BOTÃO DO INSTAGRAM: ESCREVA AQUI -->
+## 📡 Connect
 
 </td>
 </tr>
@@ -76,7 +68,7 @@ Backend Development · CRM Development · Process Automation · Workflow Automat
 
 ---
 
-## 🐍 Minhas contribuições
+## 🐍 My Contributions
 
 <div align="center">
 
@@ -88,7 +80,7 @@ Backend Development · CRM Development · Process Automation · Workflow Automat
 
 <br/>
 
-<sub>Comendo contribuições e acumulando commits. 🐍</sub>
+<sub>Eating contributions and collecting commits. 🐍</sub>
 
 </div>
 
@@ -96,6 +88,6 @@ Backend Development · CRM Development · Process Automation · Workflow Automat
 
 <div align="center">
 
-**Feito com café, código e uma quantidade questionável de ideias.**
+**Made with coffee, code and a questionable amount of ideas.**
 
 </div>
