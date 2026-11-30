@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1100&color=FF253A&center=true&vCenter=true&width=720&lines=Ol%C3%A1%2C+eu+sou+Gabriel+Vidal+%F0%9F%91%8B;Backend+%7C+APIs+%7C+Automa%C3%A7%C3%B5es;Construindo+coisas+e+conectando+sistemas;Um+dia+um+projeto+vai+me+deixar+milion%C3%A1rio" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1800&color=FF253A&center=true&vCenter=true&width=720&lines=Full+Stack+Developer;AURA+999%2B+%E2%9C%A8" alt="Full Stack Developer / Aura 999+" />
 
 <table>
 <tr>
@@ -39,7 +39,7 @@ Backend Development · CRM Development · Process Automation · Workflow Automat
 
 ## 📡 Connect
 
-[![Linktree](https://img.shields.io/badge/Linktree-FF253A?style=for-the-badge&logo=linktree&logoColor=white)](https://linktr.ee/gabszv)
+[![Linktree](https://img.shields.io/badge/LINKTREE-0D1117?style=for-the-badge&logo=linktree&logoColor=white)](https://linktr.ee/gabszv)
 
 </td>
 </tr>
@@ -81,6 +81,16 @@ Backend Development · CRM Development · Process Automation · Workflow Automat
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gabszv/gabszv/output/github-contribution-grid-snake.svg">
   <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/gabszv/gabszv/output/github-contribution-grid-snake.svg" width="100%">
 </picture>
+
+</div>
+
+---
+
+## 💻 My Commits
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=gabszv&bg_color=0D1117&color=FF253A&line=FF253A&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub Commits Activity"/>
 
 </div>
 
