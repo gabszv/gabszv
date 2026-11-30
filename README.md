@@ -39,6 +39,8 @@ Backend Development · CRM Development · Process Automation · Workflow Automat
 
 ## 📡 Connect
 
+[![Linktree](https://img.shields.io/badge/Linktree-FF253A?style=for-the-badge&logo=linktree&logoColor=white)](https://linktr.ee/gabszv)
+
 </td>
 </tr>
 </table>
@@ -52,6 +54,8 @@ Backend Development · CRM Development · Process Automation · Workflow Automat
 <img src="https://skillicons.dev/icons?i=javascript,typescript,java,python,html,css,nodejs,mysql,postgres,docker,git,github,vscode,linux,tensorflow,n8n&theme=dark" />
 
 </div>
+
+---
 
 ## 📊 GitHub Stats
 
@@ -77,10 +81,6 @@ Backend Development · CRM Development · Process Automation · Workflow Automat
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gabszv/gabszv/output/github-contribution-grid-snake.svg">
   <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/gabszv/gabszv/output/github-contribution-grid-snake.svg" width="100%">
 </picture>
-
-<br/>
-
-<sub>Eating contributions and collecting commits. 🐍</sub>
 
 </div>
 
