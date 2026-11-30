@@ -72,7 +72,7 @@ Backend Development · CRM Development · Process Automation · Workflow Automat
 
 ---
 
-## 🐍 My Contributions
+## My Commits
 
 <div align="center">
 
@@ -84,20 +84,4 @@ Backend Development · CRM Development · Process Automation · Workflow Automat
 
 </div>
 
----
 
-## 💻 My Commits
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=gabszv&bg_color=0D1117&color=FF253A&line=FF253A&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub Commits Activity"/>
-
-</div>
-
----
-
-<div align="center">
-
-**Made with coffee, code and a questionable amount of ideas.**
-
-</div>
