@@ -1,33 +1,55 @@
  <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=16&duration=3500&pause=1200&color=FF253A&center=true&vCenter=true&width=500&lines=BACKEND+DEVELOPER;AUTOMATION+ENGINEER;BUILDING+THINGS+THAT+MATTER" />
-
-</div>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1100&color=FF253A&center=true&vCenter=true&width=720&lines=Ol%C3%A1%2C+eu+sou+Gabriel+Vidal+%F0%9F%91%8B;Backend+%7C+APIs+%7C+Automa%C3%A7%C3%B5es;Construindo+coisas+e+conectando+sistemas;Um+dia+um+projeto+vai+me+deixar+milion%C3%A1rio" alt="Typing SVG" />
 
 <table>
 <tr>
-<td width="65%" valign="middle">
+<td width="62%" valign="middle">
 
-# Olá, eu sou
+# Gabriel <span style="color:#ff253a">Vidal</span>
 
-# Gabriel <span>Vidal</span>
+### Backend Developer · Automation Engineer
 
-**Backend Developer · Automation Engineer**
+Construindo coisas, conectando sistemas e às vezes quebrando produção. ☕
 
-Construindo coisas, conectando sistemas e transformando ideias em soluções.
-
-<br>
-
-`BACKEND`　/　`APIs`　/　`AUTOMAÇÕES`
-
-<br>
-
-[GitHub](https://github.com/gabszv)　·　[LinkedIn](https://www.linkedin.com/in/gabriel-vidal-oliveira/)　·　[Instagram](https://www.instagram.com/gabsz.v/)　·　[Email](mailto:dev.gabrielvidal@gmail.com)
+<!-- BOTÕES PRINCIPAIS: ESCREVA AQUI OS BOTÕES QUE DESEJA ADICIONAR -->
 
 </td>
-<td width="35%" align="center" valign="middle">
+<td width="38%" align="center">
 
-<img src="./avatar.png" width="250" alt="Gabriel Vidal"/>
+<div align="center">
+  <img src="./avatar.png" width="240" alt="Bonequinho do Gabriel"/>
+</div>
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+<table>
+<tr>
+<td width="68%" valign="top">
+
+## 🔴 Sobre mim
+
+Desenvolvedor de software com foco em **backend, APIs, automações e integrações**.
+
+Trabalho com JavaScript, Python, SQL, Node.js, n8n e Bitrix24. Gosto de transformar processos complicados em soluções simples, conectar sistemas e automatizar o que não deveria precisar ser feito manualmente.
+
+**Ah, e claro:** um dia ainda vou vender um projeto daqui por milhões. Tmj! 🚀
+
+</td>
+<td width="32%" valign="top">
+
+## 📡 Conecte-se
+
+<!-- BOTÃO DE EMAIL: ESCREVA AQUI -->
+
+<!-- BOTÃO DO LINKEDIN: ESCREVA AQUI -->
+
+<!-- BOTÃO DO INSTAGRAM: ESCREVA AQUI -->
 
 </td>
 </tr>
@@ -35,53 +57,48 @@ Construindo coisas, conectando sistemas e transformando ideias em soluções.
 
 ---
 
-### 01 / SOBRE MIM
-
-Sou desenvolvedor de software com foco em **backend, APIs, automações e integrações**.
-
-Trabalho conectando tecnologias, desenvolvendo soluções e simplificando processos que podem ser automatizados.
-
-Acredito que tecnologia não deve apenas resolver problemas. Deve criar possibilidades.
-
----
-
-### 02 / TECNOLOGIAS
-
-**Linguagens & Desenvolvimento**
-
-<img src="https://skillicons.dev/icons?i=javascript,typescript,python,java,nodejs&theme=dark" />
-
-**Banco de dados & Ferramentas**
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres,docker,git,github&theme=dark" />
-
-**Integrações & Automação**
-
-`n8n`　 `Bitrix24`　 `REST APIs`　 `Webhooks`　 `SQL`
-
----
-
-### 03 / PROJETOS
-
-Projetos, experimentos e soluções desenvolvidas ao longo da minha jornada.
-
-**Leirb** — Projeto em desenvolvimento
-
-[Explorar repositório →](https://github.com/gabszv/Leirb)
-
-[Ver todos os projetos →](https://github.com/gabszv?tab=repositories)
-
----
-
-### 04 / GITHUB ACTIVITY
+## 🔴 My Stack ~
 
 <div align="center">
 
-<img width="90%" src="https://github-readme-stats.vercel.app/api?username=gabszv&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF253A&icon_color=FF253A&text_color=FFFFFF&rank_icon=github" />
+[![Skills](https://skillicons.dev/icons?i=javascript,typescript,nodejs,python,java,mysql,postgres,docker,git,github&theme=dark)](https://skillicons.dev)
 
 <br/>
 
-<img width="90%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabszv&layout=compact&hide_border=true&bg_color=0D1117&title_color=FF253A&text_color=FFFFFF&langs_count=6" />
+<!-- BOTÕES DE FERRAMENTAS E TECNOLOGIAS: ESCREVA AQUI -->
+
+</div>
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<a href="https://github.com/gabszv">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=gabszv&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF253A&icon_color=FF253A&text_color=FFFFFF&rank_icon=github" alt="Estatísticas do GitHub"/>
+</a>
+<a href="https://github.com/gabszv">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabszv&layout=compact&hide_border=true&bg_color=0D1117&title_color=FF253A&text_color=FFFFFF&langs_count=6" alt="Linguagens mais usadas"/>
+</a>
+
+</div>
+
+---
+
+## 🐍 Minhas contribuições
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gabszv/gabszv/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gabszv/gabszv/output/github-contribution-grid-snake.svg">
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/gabszv/gabszv/output/github-contribution-grid-snake.svg" width="100%">
+</picture>
+
+<br/>
+
+<sub>Comendo contribuições e acumulando commits. 🐍</sub>
 
 </div>
 
@@ -89,8 +106,6 @@ Projetos, experimentos e soluções desenvolvidas ao longo da minha jornada.
 
 <div align="center">
 
-**DREAM IT. BUILD IT. MAKE IT REAL.**
-
-<sub>Gabriel Vidal © 2026 · Desenvolvido com curiosidade e café.</sub>
+**Feito com café, código e uma quantidade questionável de ideias.**
 
 </div>
