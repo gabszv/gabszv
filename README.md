@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1800&color=FF253A&center=true&vCenter=true&width=720&lines=Full+Stack+Developer;AURA+999%2B+%E2%9C%A8" alt="Full Stack Developer / Aura 999+" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1800&color=FF253A&center=true&vCenter=true&width=720&lines=Full+Stack+Developer;AURA+999%2B" alt="Full Stack Developer / Aura 999+" />
 
 <table>
 <tr>
