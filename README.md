@@ -34,11 +34,7 @@ Construindo coisas, conectando sistemas e às vezes quebrando produção. ☕
 
 ## 🔴 Sobre mim
 
-Desenvolvedor de software com foco em **backend, APIs, automações e integrações**.
-
-Trabalho com JavaScript, Python, SQL, Node.js, n8n e Bitrix24. Gosto de transformar processos complicados em soluções simples, conectar sistemas e automatizar o que não deveria precisar ser feito manualmente.
-
-**Ah, e claro:** um dia ainda vou vender um projeto daqui por milhões. Tmj! 🚀
+Backend Development · CRM Development · Process Automation · Workflow Automation · API Integration · System Integration · Database Management · Artificial Intelligence · Machine Learning · Software Testing · Web Development · Business Process Optimization
 
 </td>
 <td width="32%" valign="top">
