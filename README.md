@@ -57,15 +57,13 @@ Trabalho com JavaScript, Python, SQL, Node.js, n8n e Bitrix24. Gosto de transfor
 
 ---
 
-## 🔴🔴 My Stack ~
+## ## 🔴 Tech Stack
 
 <div align="center">
 
-💻 Languages & Development
+<img src="https://skillicons.dev/icons?i=javascript,typescript,java,python,html,css,nodejs,mysql,postgres,docker,git,github,vscode,linux,tensorflow,n8n&theme=dark" />
 
-<img src="https://skillicons.dev/icons?i=javascript,typescript,java,python,html,css,nodejs&theme=dark" />
-
-<br/><br/>
+</div>
 
 🛠️ Tools & Environment
 
