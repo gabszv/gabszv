@@ -65,27 +65,6 @@ Trabalho com JavaScript, Python, SQL, Node.js, n8n e Bitrix24. Gosto de transfor
 
 </div>
 
-
-<br/><br/>
-
-⚙️ Automation & Integrations
-
-
-
-
-
-
-<br/><br/>
-
-🧪 Testing & Data
-
-
-
-
-
-</div>
----
-
 ## 📊 GitHub Stats
 
 <div align="center">
